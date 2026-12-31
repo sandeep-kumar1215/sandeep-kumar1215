@@ -15,9 +15,9 @@ An Android app that keeps the phone quiet while you work and still delivers ever
 <sub>Kotlin · Jetpack Compose · Room · WorkManager</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://csikanbanapp.vercel.app/"><img src="images/kanban.png" alt="KanBan App dashboard"></a>
+<a href="https://csikanbanapp.vercel.app/"><img src="images/kanban.png" alt="KanBan App start page"></a>
 <h3><a href="https://github.com/sandeep-kumar1215/Celebal-Summer-Internship/tree/main/KanBan">KanBan App</a></h3>
-A task board with drag and drop, a calendar, charts and shared workspaces. My final internship project. <a href="https://csikanbanapp.vercel.app/">Open it</a>.<br><br>
+A task board with drag and drop, a calendar, charts and shared workspaces. The final project of my internship. <a href="https://csikanbanapp.vercel.app/">Open it</a>.<br><br>
 <sub>Next.js · TypeScript · Firebase · Tailwind CSS</sub>
 </td>
 </tr>
