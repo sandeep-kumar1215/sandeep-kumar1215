@@ -1,4 +1,4 @@
-<img src="images/banner-plum.svg" width="100%" alt="Sandeep Lamba. I build it, ship it, then keep it running. Locked in on Docker, Jenkins, Kubernetes and AWS.">
+<img src="images/banner-2.svg" width="100%" alt="Sandeep Lamba. I build it, ship it, then keep it running. Locked in on Docker, Jenkins, Kubernetes and AWS.">
 
 Hey, I'm Sandeep, a software engineer. I write back ends in Java and Spring Boot and front ends in React. Right now I'm going deep on DevOps and cloud.
 
@@ -24,4 +24,4 @@ More: a [student and course API](https://github.com/sandeep-kumar1215/student-Ma
 
 ## My stack
 
-<img src="images/stack-plum.png" width="100%" alt="I build with Java, Spring Boot, React, JavaScript, Kotlin, Python, SQL, PostgreSQL, MySQL and Tailwind CSS. I'm learning Docker, Jenkins, Kubernetes and AWS.">
+<img src="images/stack-2.png" width="100%" alt="I build with Java, Spring Boot, Salesforce, React, JavaScript, Python, SQL, PostgreSQL, MySQL and Tailwind CSS. I'm learning Docker, Jenkins, Kubernetes and AWS.">
