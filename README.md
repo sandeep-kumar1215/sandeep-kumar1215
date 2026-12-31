@@ -15,10 +15,10 @@ An Android app that keeps the phone quiet while you work and still delivers ever
 <sub>Kotlin · Jetpack Compose · Room · WorkManager</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://csikanbanapp.vercel.app/"><img src="images/kanban.png" alt="KanBan App start page"></a>
-<h3><a href="https://github.com/sandeep-kumar1215/Celebal-Summer-Internship/tree/main/KanBan">KanBan App</a></h3>
-A task board with drag and drop, a calendar, charts and shared workspaces. The final project of my internship. <a href="https://csikanbanapp.vercel.app/">Open it</a>.<br><br>
-<sub>Next.js · TypeScript · Firebase · Tailwind CSS</sub>
+<a href="https://github.com/sandeep-kumar1215/student-Management"><img src="images/student-api.png" alt="Student API: four of its endpoints"></a>
+<h3><a href="https://github.com/sandeep-kumar1215/student-Management">Student Management API</a></h3>
+A REST API for students and courses, with input checks and a clear split between controller, service and database.<br><br>
+<sub>Java 21 · Spring Boot 3 · JPA · MySQL</sub>
 </td>
 </tr>
 <tr>
@@ -37,7 +37,7 @@ My pipelines, from one stage in a container to building Campus Study, a Spring B
 </tr>
 </table>
 
-Also here: a [student and course API](https://github.com/sandeep-kumar1215/student-Management) in Spring Boot.
+Also here: my week by week [React internship work](https://github.com/sandeep-kumar1215/Celebal-Summer-Internship).
 
 ## Tools
 
