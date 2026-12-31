@@ -9,16 +9,16 @@ I'm a software engineer. I build back ends with Java and Spring Boot and front e
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/sandeep-kumar1215/job-hunter"><img src="images/job-hunter.png" alt="Job Hunter: jobs ranked by score"></a>
+<h3><a href="https://github.com/sandeep-kumar1215/job-hunter">Job Hunter</a></h3>
+Collects openings from about 200 company feeds and open job boards, removes duplicates, and scores each job against your skills with rules you can read.<br><br>
+<sub>Java 21 · Spring Boot 4 · Spring Security · PostgreSQL · Docker</sub>
+</td>
+<td width="50%" valign="top">
 <img src="images/focusapp.png" alt="FocusApp: a quiet phone while you work">
 <h3>FocusApp</h3>
 An Android app that keeps the phone quiet while you work and still delivers every reminder on time, even when it is closed. The code is private for now.<br><br>
 <sub>Kotlin · Jetpack Compose · Room · WorkManager</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/sandeep-kumar1215/student-Management"><img src="images/student-api.png" alt="Student API: four of its endpoints"></a>
-<h3><a href="https://github.com/sandeep-kumar1215/student-Management">Student Management API</a></h3>
-A REST API for students and courses, with input checks and a clear split between controller, service and database.<br><br>
-<sub>Java 21 · Spring Boot 3 · JPA · MySQL</sub>
 </td>
 </tr>
 <tr>
@@ -37,7 +37,7 @@ My pipelines, from one stage in a container to building Campus Study, a Spring B
 </tr>
 </table>
 
-Also here: my week by week [React internship work](https://github.com/sandeep-kumar1215/Celebal-Summer-Internship).
+Also here: a [student and course API](https://github.com/sandeep-kumar1215/student-Management) in Spring Boot, and my week by week [React internship work](https://github.com/sandeep-kumar1215/Celebal-Summer-Internship).
 
 ## Tools
 
