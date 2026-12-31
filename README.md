@@ -7,16 +7,16 @@ Hey, I'm Sandeep, a software engineer. I write back ends in Java and Spring Boot
 
 ## Stuff I built
 
-<a href="https://github.com/sandeep-kumar1215/job-hunter"><img src="images/job-hunter.png" width="100%" alt="Job Hunter: finds jobs that fit you, and shows you why"></a>
+<a href="https://github.com/sandeep-kumar1215/job-hunter"><img src="images/card-job-hunter.png" width="100%" alt="Job Hunter: finds jobs that fit you, and shows you why"></a>
 
 **[Job Hunter](https://github.com/sandeep-kumar1215/job-hunter)** reads about 200 company feeds and open job boards, removes duplicates, and scores each job against your skills with rules you can read. Java 21, Spring Boot 4, Spring Security, PostgreSQL, Docker.
 
-<img src="images/focusapp.png" width="100%" alt="FocusApp: your phone goes quiet, your reminders still show up on time">
+<img src="images/card-focusapp.png" width="100%" alt="FocusApp: your phone goes quiet, your reminders still show up on time">
 
 **FocusApp** is an Android app that blocks calls and notifications while you work. Reminders arrive even when the app is closed. Kotlin, Jetpack Compose, Room, WorkManager. The code is private for now.
 
-<a href="https://deliverdash.netlify.app/"><img src="images/deliverdash.png" width="49%" alt="DeliverDash: every delivery order on one board"></a>
-<a href="https://github.com/sandeep-kumar1215/jenkins-practice"><img src="images/jenkins.png" width="49%" alt="Pipelines: Jenkins builds the back end, then the front end"></a>
+<a href="https://deliverdash.netlify.app/"><img src="images/card-deliverdash.png" width="49%" alt="DeliverDash: every delivery order on one board"></a>
+<a href="https://github.com/sandeep-kumar1215/jenkins-practice"><img src="images/card-jenkins.png" width="49%" alt="Pipelines: Jenkins builds the back end, then the front end"></a>
 
 **[DeliverDash](https://deliverdash.netlify.app/)** is an order dashboard with drag and drop, charts and a calendar, from my React internship. **[Pipelines](https://github.com/sandeep-kumar1215/jenkins-practice)** is where I practise Jenkins with Docker.
 
@@ -24,4 +24,4 @@ More: a [student and course API](https://github.com/sandeep-kumar1215/student-Ma
 
 ## My stack
 
-<img src="images/stack.png" width="100%" alt="I build with Java, Spring Boot, React, JavaScript, Kotlin, Python, SQL, PostgreSQL, MySQL and Tailwind CSS. I'm learning Docker, Jenkins, Kubernetes and AWS.">
+<img src="images/card-stack.png" width="100%" alt="I build with Java, Spring Boot, React, JavaScript, Kotlin, Python, SQL, PostgreSQL, MySQL and Tailwind CSS. I'm learning Docker, Jenkins, Kubernetes and AWS.">
